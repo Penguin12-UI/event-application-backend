@@ -101,5 +101,5 @@ app.listen(PORT, "localhost", (error) => {
     console.error(error.message);
     process.exit(1);
   }
-  console.log(`Server is dead: http://localhost:${PORT}`);
+  console.log(`Server is running: http://localhost:${PORT}`);
 });
